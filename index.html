@@ -1,126 +1,22 @@
-<!DOCTYPE html>
-<html lang="hi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Manoj CSC Online | अटल ई सेवा केंद्र पाली</title>
-<meta name="description" content="Manoj CSC Online अटल ई सेवा केंद्र पाली में ऑनलाइन सेवाएं, सरकारी योजनाएं, किसान सेवाएं और दस्तावेज संबंधी सहायता।">
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Manoj CSC Online अटल ई सेवा केंद्र पाली - ऑनलाइन सेवाएं, किसान, दस्तावेज, भर्ती एवं योजनाओं की जानकारी।"><title>Manoj CSC Online | अटल ई सेवा केंद्र पाली</title>
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:#eef4fc;color:#152b50}
-header{background:linear-gradient(145deg,#071b45,#103e80,#082454);text-align:center;color:white;padding:24px 15px;border-bottom:5px solid #eab54e}
-.logo{width:85px;height:85px;border:3px solid #f5cb72;border-radius:50%;margin:auto;display:grid;place-items:center;font-size:24px;font-weight:bold;color:#ffdc8b;background:#15376b;box-shadow:0 4px 15px #0006}
-h1{font-size:26px;color:#ffda83;margin:14px 0 5px}
-h2{font-size:22px}
-header p{margin:6px 0}
-nav{background:white;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;padding:14px;position:sticky;top:0;z-index:2;box-shadow:0 2px 6px #0002}
-nav a{text-decoration:none;color:#15376b;font-weight:bold}
-main{max-width:1050px;margin:auto;padding:15px}
-.hero{background:linear-gradient(120deg,#fff0ca,#fff,#e3efff);text-align:center;padding:28px 14px;border-radius:18px;border:1px solid #e5c17b;margin-top:12px}
-.hero h2{color:#102e62}
-.search{width:100%;max-width:560px;border:2px solid #c7932f;border-radius:10px;padding:15px;font-size:17px;background:white}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.service{background:white;border:1px solid #d6b66f;border-radius:14px;padding:20px 8px;box-shadow:0 4px 10px #173e7515;cursor:pointer;color:#15376b;font:inherit;transition:.2s}
-.service:hover{background:#fff5d9;transform:translateY(-3px)}
-.service span{font-size:35px;display:block;margin-bottom:10px}
-.service strong{font-size:16px}
-.info{background:white;border-left:5px solid #d6a341;border-radius:12px;padding:20px;margin:20px 0;scroll-margin-top:65px}
-.notice{background:#12376e;color:white;padding:18px;border-radius:12px;margin:20px 0}
-.contact{background:linear-gradient(145deg,#09214c,#164787);color:white;padding:24px 12px;text-align:center;border-radius:16px;border:2px solid #e5b75a}
-.btn{display:inline-block;padding:13px 17px;border-radius:9px;background:#f4c86b;color:#102e62;text-decoration:none;font-weight:bold;margin:5px}
-.wa{background:#169447;color:white}
-footer{background:#071b36;color:white;text-align:center;padding:20px;font-size:14px;margin-top:20px}
-#noResult{display:none;text-align:center}
-</style>
-</head>
-<body>
-<header id="home">
-<div class="logo">CSC</div>
-<h1>MANOJ CSC ONLINE</h1>
-<p>अटल ई सेवा केंद्र पाली</p>
-<p>आपकी सेवा, हमारा विश्वास</p>
-</header>
-<nav>
-<a href="#home">होम</a>
-<a href="#services">सेवाएं</a>
-<a href="#updates">जानकारी</a>
-<a href="#contact">संपर्क</a>
-</nav>
-<main>
-<section class="hero">
-<h2>सभी प्रकार के ऑनलाइन कार्य</h2>
-<p>सरकारी योजनाएं • दस्तावेज • किसान सेवाएं • बैंकिंग</p>
-<input id="search" class="search" placeholder="अपनी सेवा खोजें..." aria-label="सेवा खोजें">
-</section>
-<h2 id="services">हमारी प्रमुख सेवाएं</h2>
-<div class="grid" id="serviceGrid"></div>
-<p id="noResult">कोई सेवा नहीं मिली। दूसरा नाम लिखें।</p>
-<section class="info" id="detail">
-<h2 id="detailTitle">सेवा की जानकारी</h2>
-<p id="detailText">किसी भी सेवा पर क्लिक करें।</p>
-</section>
-<section class="notice" id="updates">
-<h2>महत्वपूर्ण जानकारी</h2>
-<p>सरकारी योजनाओं, भर्ती एवं ऑनलाइन सेवाओं की नवीनतम जानकारी के लिए हमारे केंद्र से संपर्क करें।</p>
-</section>
-<section class="info">
-<h2>हमारे केंद्र की सुविधाएं</h2>
-<p>पासपोर्ट फोटो, कलर प्रिंट, ब्लैक एंड व्हाइट प्रिंट, स्कैन, फोटो कॉपी एवं ऑनलाइन फॉर्म भरने में सहायता।</p>
-</section>
-<section class="contact" id="contact">
-<h2>संपर्क करें</h2>
-<p>MANOJ CSC ONLINE<br>अटल ई सेवा केंद्र पाली</p>
-<p>ढीमरखेड़ा मेन रोड, पंचायत भवन के पास, पाली</p>
-<p>मोबाइल: 8959232445</p>
-<a class="btn" href="tel:8959232445">📞 कॉल करें</a>
-<a class="btn wa" href="https://wa.me/918959232445">WhatsApp संपर्क</a>
-  <a class="btn wa"
-href="https://whatsapp.com/channel/0029Vb9eFolICVft8e4hTn47"
-target="_blank" rel="noopener noreferrer">
-📢 हमारा WhatsApp चैनल Follow करें
-</a>
-</section>
-</main>
-<footer>© Manoj CSC Online | Atal eSeva Kendra Pali<br>आपकी सेवा, हमारा विश्वास</footer>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;background:#eef3fa;color:#172c50;line-height:1.6}header{background:linear-gradient(140deg,#071b43,#174b90);color:white;text-align:center;padding:25px 12px;border-bottom:5px solid #efc267}.logo{display:grid;place-items:center;margin:auto;width:85px;height:85px;border-radius:50%;border:3px solid #f5cc70;color:#f5cc70;font-size:25px;font-weight:bold}h1{color:#ffda86;font-size:26px;margin:10px 0 0}header p{margin:3px}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;background:white;padding:12px;position:sticky;top:0;z-index:2}a{color:#15549a}nav a{font-weight:bold;text-decoration:none}main{max-width:1050px;margin:auto;padding:15px}.hero{background:linear-gradient(120deg,#fff1cb,white,#e1eeff);padding:22px 15px;text-align:center;border:1px solid #e2bd70;border-radius:16px}h2{font-size:22px}input{width:100%;max-width:600px;padding:14px;border:2px solid #c99b3f;border-radius:9px;font-size:17px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.tile{background:white;border:1px solid #e1c483;border-radius:12px;padding:16px 9px;text-align:center;color:#17376c;cursor:pointer;font:inherit}.tile span{display:block;font-size:30px}.info,.panel{background:white;border-left:5px solid #d5a642;padding:17px;margin:18px 0;border-radius:10px;scroll-margin-top:65px}.contact{background:#102f62;color:white;text-align:center;padding:22px 10px;border-radius:14px}.btn{display:inline-block;background:#f3c66c;color:#17376c;padding:12px 16px;border-radius:8px;margin:5px;text-decoration:none;font-weight:bold}.wa{background:#158a46;color:white}footer{text-align:center;background:#071b43;color:white;padding:18px}small{color:#54647a}#empty{display:none}button:focus-visible,a:focus-visible{outline:3px solid #dc8c00}
+</style></head><body>
+<header id="home"><div class="logo">CSC</div><h1>MANOJ CSC ONLINE</h1><p>अटल ई सेवा केंद्र पाली</p><p>आपकी सेवा, हमारा विश्वास</p></header>
+<nav><a href="#home">होम</a><a href="#services">सेवाएं</a><a href="#updates">योजनाएं व भर्ती</a><a href="#contact">संपर्क</a></nav>
+<main><section class="hero"><h2>सभी प्रकार के ऑनलाइन कार्य</h2><p>दस्तावेज • किसान सेवाएं • बैंकिंग • सरकारी जानकारी</p><input id="search" placeholder="सेवा खोजें – जैसे आधार, PAN, किसान" aria-label="सेवा खोजें"></section>
+<h2 id="services">हमारी प्रमुख सेवाएं</h2><div class="grid" id="grid"></div><p id="empty">सेवा नहीं मिली। दूसरा नाम लिखें।</p>
+<section class="info" id="detail"><h2 id="dt">सेवा की जानकारी</h2><p id="dd">किसी सेवा पर क्लिक करके विवरण देखें।</p></section>
+<h2 id="updates">सरकारी योजनाएं एवं भर्ती जानकारी</h2>
+<section class="panel"><h3>सरकारी भर्ती</h3><p>नई भर्ती, पात्रता, अंतिम तारीख एवं आवश्यक दस्तावेजों की जानकारी के लिए केंद्र से संपर्क करें। आवेदन से पहले संबंधित विभाग की आधिकारिक सूचना जांचें।</p></section>
+<section class="panel"><h3>किसान एवं सरकारी योजनाएं</h3><p>पीएम किसान, किसान पंजीयन, सामाजिक सुरक्षा योजनाएं और अन्य उपलब्ध सेवाओं की जानकारी।</p></section>
+<section class="panel"><h3>विद्यार्थी एवं छात्रवृत्ति</h3><p>छात्रवृत्ति, प्रवेश और ऑनलाइन फॉर्म भरने में सहायता। पात्रता संबंधित आधिकारिक सूचना से जांचें।</p></section>
+<section class="panel"><h3>जरूरी दस्तावेज</h3><p>आधार कार्ड, मोबाइल नंबर, फोटो और संबंधित प्रमाण पत्र सेवा के अनुसार आवश्यक हो सकते हैं। सटीक सूची केंद्र से पूछें।</p><small>यह सूचना वेबसाइट है, सरकारी वेबसाइट नहीं।</small></section>
+<section class="panel"><h3>फोटो एवं प्रिंट सुविधा</h3><p>पासपोर्ट फोटो, फोटो कॉपी, कलर एवं ब्लैक एंड व्हाइट प्रिंट, स्कैन और कार्ड प्रिंट।</p></section>
+<section class="contact" id="contact"><h2>संपर्क करें</h2><p>अटल ई सेवा केंद्र पाली</p><p>ढीमरखेड़ा मेन रोड, पंचायत भवन के पास, पाली</p><p>मोबाइल: 8959232445</p><a class="btn" href="tel:8959232445">📞 कॉल करें</a><a class="btn wa" href="https://wa.me/918959232445">WhatsApp संपर्क</a><a class="btn wa" href="https://whatsapp.com/channel/0029Vb9eFolICVft8e4hTn47" target="_blank" rel="noopener noreferrer">📢 WhatsApp चैनल Follow करें</a></section></main>
+<footer>© Manoj CSC Online | अटल ई सेवा केंद्र पाली<br>आपकी सेवा, हमारा विश्वास</footer>
 <script>
-const services=[
-["🪪","आधार कार्ड","आधार से संबंधित उपलब्ध सेवाओं एवं आवश्यक दस्तावेजों की जानकारी केंद्र पर प्राप्त करें।","aadhaar aadhar"],
-["💳","पैन कार्ड","नया पैन कार्ड एवं पैन सुधार के लिए संपर्क करें।","pan"],
-["🏥","आयुष्मान कार्ड","आयुष्मान कार्ड एवं उपलब्ध e-KYC की जानकारी प्राप्त करें।","ayushman"],
-["👨‍🌾","पीएम किसान","किसान पंजीयन एवं पीएम किसान संबंधी जानकारी प्राप्त करें।","pm kisan farmer"],
-["👨‍👩‍👧","समग्र आईडी","समग्र आईडी एवं उपलब्ध अपडेट सेवाओं की जानकारी प्राप्त करें।","samagra"],
-["🏦","बैंकिंग सेवा","उपलब्ध बैंकिंग एवं AEPS सेवाओं की जानकारी प्राप्त करें।","bank aeps"],
-["📄","आय, जाति, निवास","प्रमाण पत्र ऑनलाइन आवेदन में सहायता।","certificate"],
-["🎓","छात्रवृत्ति","छात्रवृत्ति एवं शिक्षा संबंधी ऑनलाइन आवेदन जानकारी।","scholarship"],
-["💼","सरकारी भर्ती","सरकारी नौकरी एवं ऑनलाइन फॉर्म संबंधी जानकारी।","job vacancy"],
-["📋","ई श्रम कार्ड","ई श्रम एवं संबंधित सेवाओं की जानकारी।","eshram"],
-["🗳️","वोटर आईडी","वोटर आईडी संबंधित ऑनलाइन सेवाओं की जानकारी।","voter"],
-["🖨️","फोटो एवं प्रिंट","पासपोर्ट फोटो, प्रिंट, स्कैन एवं फोटो कॉपी सुविधा।","print photo"]
-];
-const grid=document.getElementById("serviceGrid");
-services.forEach(s=>{
-const b=document.createElement("button");
-b.className="service";
-b.dataset.search=(s[1]+" "+s[3]).toLowerCase();
-b.innerHTML="<span>"+s[0]+"</span><strong>"+s[1]+"</strong>";
-b.onclick=()=>{
-document.getElementById("detailTitle").textContent=s[1];
-document.getElementById("detailText").textContent=s[2];
-document.getElementById("detail").scrollIntoView({behavior:"smooth"});
-};
-grid.appendChild(b);
-});
-document.getElementById("search").addEventListener("input",function(){
-let q=this.value.toLowerCase().trim();
-let count=0;
-document.querySelectorAll(".service").forEach(b=>{
-let show=b.dataset.search.includes(q);
-b.style.display=show?"":"none";
-if(show)count++;
-});
-document.getElementById("noResult").style.display=count?"none":"block";
-});
-</script>
-</body>
-</html>
+const data=[["🪪","आधार कार्ड","आधार संबंधी उपलब्ध सेवाओं और आवश्यक दस्तावेजों के लिए संपर्क करें।","aadhaar aadhar"],["💳","पैन कार्ड","नया पैन एवं सुधार आवेदन में सहायता।","pan"],["🏥","आयुष्मान कार्ड","आयुष्मान कार्ड एवं उपलब्ध e-KYC की जानकारी।","ayushman"],["👨‍🌾","पीएम किसान","पीएम किसान एवं किसान पंजीयन संबंधी जानकारी।","pm kisan farmer"],["👨‍👩‍👧","समग्र आईडी","समग्र आईडी एवं उपलब्ध अपडेट की जानकारी।","samagra"],["🏦","बैंकिंग एवं AEPS","उपलब्ध बैंकिंग एवं AEPS सेवाओं की जानकारी।","bank"],["📄","आय जाति निवास","प्रमाण पत्र ऑनलाइन आवेदन में सहायता।","certificate"],["🎓","छात्रवृत्ति","छात्रवृत्ति एवं शिक्षा फॉर्म की जानकारी।","scholarship"],["💼","सरकारी भर्ती","भर्ती एवं ऑनलाइन फॉर्म संबंधी जानकारी।","job vacancy"],["📋","ई श्रम कार्ड","ई श्रम संबंधी जानकारी।","eshram"],["🗳️","वोटर आईडी","वोटर आईडी संबंधी ऑनलाइन सेवाएं।","voter"],["🖨️","फोटो एवं प्रिंट","फोटो, प्रिंट, स्कैन और फोटो कॉपी।","print photo"]];
+const grid=document.getElementById("grid");data.forEach(s=>{const b=document.createElement("button");b.className="tile";b.dataset.search=(s[1]+" "+s[3]).toLowerCase();const icon=document.createElement("span");icon.textContent=s[0];const name=document.createElement("strong");name.textContent=s[1];b.append(icon,name);b.onclick=()=>{document.getElementById("dt").textContent=s[1];document.getElementById("dd").textContent=s[2];document.getElementById("detail").scrollIntoView({behavior:"smooth"});};grid.append(b);});document.getElementById("search").addEventListener("input",function(){let n=0;document.querySelectorAll(".tile").forEach(b=>{const show=b.dataset.search.includes(this.value.trim().toLowerCase());b.hidden=!show;if(show)n++;});document.getElementById("empty").style.display=n?"none":"block";});
+</script></body></html>
