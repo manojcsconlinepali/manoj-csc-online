@@ -19,4 +19,91 @@
 <script>
 const data=[["🪪","आधार कार्ड","आधार संबंधी उपलब्ध सेवाओं और आवश्यक दस्तावेजों के लिए संपर्क करें।","aadhaar aadhar"],["💳","पैन कार्ड","नया पैन एवं सुधार आवेदन में सहायता।","pan"],["🏥","आयुष्मान कार्ड","आयुष्मान कार्ड एवं उपलब्ध e-KYC की जानकारी।","ayushman"],["👨‍🌾","पीएम किसान","पीएम किसान एवं किसान पंजीयन संबंधी जानकारी।","pm kisan farmer"],["👨‍👩‍👧","समग्र आईडी","समग्र आईडी एवं उपलब्ध अपडेट की जानकारी।","samagra"],["🏦","बैंकिंग एवं AEPS","उपलब्ध बैंकिंग एवं AEPS सेवाओं की जानकारी।","bank"],["📄","आय जाति निवास","प्रमाण पत्र ऑनलाइन आवेदन में सहायता।","certificate"],["🎓","छात्रवृत्ति","छात्रवृत्ति एवं शिक्षा फॉर्म की जानकारी।","scholarship"],["💼","सरकारी भर्ती","भर्ती एवं ऑनलाइन फॉर्म संबंधी जानकारी।","job vacancy"],["📋","ई श्रम कार्ड","ई श्रम संबंधी जानकारी।","eshram"],["🗳️","वोटर आईडी","वोटर आईडी संबंधी ऑनलाइन सेवाएं।","voter"],["🖨️","फोटो एवं प्रिंट","फोटो, प्रिंट, स्कैन और फोटो कॉपी।","print photo"]];
 const grid=document.getElementById("grid");data.forEach(s=>{const b=document.createElement("button");b.className="tile";b.dataset.search=(s[1]+" "+s[3]).toLowerCase();const icon=document.createElement("span");icon.textContent=s[0];const name=document.createElement("strong");name.textContent=s[1];b.append(icon,name);b.onclick=()=>{document.getElementById("dt").textContent=s[1];document.getElementById("dd").textContent=s[2];document.getElementById("detail").scrollIntoView({behavior:"smooth"});};grid.append(b);});document.getElementById("search").addEventListener("input",function(){let n=0;document.querySelectorAll(".tile").forEach(b=>{const show=b.dataset.search.includes(this.value.trim().toLowerCase());b.hidden=!show;if(show)n++;});document.getElementById("empty").style.display=n?"none":"block";});
-</script></body></html>
+</script><!-- SOCIAL MEDIA CHANNELS START -->
+
+<section class="social-channels">
+
+<h2>हमसे सोशल मीडिया पर जुड़ें</h2>
+
+<p>
+सरकारी योजनाएं, नई भर्ती और ऑनलाइन
+सेवाओं की जानकारी सबसे पहले पाएं।
+</p>
+
+<a class="social-btn facebook"
+href="https://www.facebook.com/share/1LU41ysHxn/"
+target="_blank" rel="noopener noreferrer">
+Facebook चैनल फॉलो करें
+</a>
+
+<a class="social-btn youtube"
+href="https://youtube.com/@manojcsconline?si=9etE_1Y7glpxdOTJ"
+target="_blank" rel="noopener noreferrer">
+YouTube चैनल Subscribe करें
+</a>
+
+<a class="social-btn whatsapp"
+href="https://whatsapp.com/channel/0029Vb9eFolICVft8e4hTn47"
+target="_blank" rel="noopener noreferrer">
+WhatsApp चैनल फॉलो करें
+</a>
+
+</section>
+
+<style>
+
+.social-channels{
+background:linear-gradient(145deg,#102747,#061426);
+padding:25px 15px;
+margin:20px 10px;
+border:2px solid #eab308;
+border-radius:18px;
+text-align:center;
+box-shadow:0 5px 15px #0004;
+}
+
+.social-channels h2{
+color:#ffd700;
+font-size:24px;
+margin-bottom:10px;
+}
+
+.social-channels p{
+color:white;
+font-size:16px;
+}
+
+.social-btn{
+display:block;
+padding:15px;
+margin:12px auto;
+max-width:400px;
+border-radius:12px;
+color:white !important;
+font-size:18px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 4px 8px #0005;
+transition:0.3s;
+}
+
+.social-btn:hover{
+transform:scale(1.03);
+opacity:0.9;
+}
+
+.facebook{
+background:#1877F2;
+}
+
+.youtube{
+background:#FF0000;
+}
+
+.whatsapp{
+background:#16A34A;
+}
+
+</style>
+
+<!-- SOCIAL MEDIA CHANNELS END --></body></html>
