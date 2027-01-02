@@ -1,855 +1,647 @@
-<!doctype html>
-<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Manoj CSC Online अटल ई सेवा केंद्र पाली - ऑनलाइन सेवाएं, किसान, दस्तावेज, भर्ती एवं योजनाओं की जानकारी।"><title>Manoj CSC Online | अटल ई सेवा केंद्र पाली</title>
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;background:#eef3fa;color:#172c50;line-height:1.6}header{background:linear-gradient(140deg,#071b43,#174b90);color:white;text-align:center;padding:25px 12px;border-bottom:5px solid #efc267}.logo{display:grid;place-items:center;margin:auto;width:85px;height:85px;border-radius:50%;border:3px solid #f5cc70;color:#f5cc70;font-size:25px;font-weight:bold}h1{color:#ffda86;font-size:26px;margin:10px 0 0}header p{margin:3px}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;background:white;padding:12px;position:sticky;top:0;z-index:2}a{color:#15549a}nav a{font-weight:bold;text-decoration:none}main{max-width:1050px;margin:auto;padding:15px}.hero{background:linear-gradient(120deg,#fff1cb,white,#e1eeff);padding:22px 15px;text-align:center;border:1px solid #e2bd70;border-radius:16px}h2{font-size:22px}input{width:100%;max-width:600px;padding:14px;border:2px solid #c99b3f;border-radius:9px;font-size:17px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.tile{background:white;border:1px solid #e1c483;border-radius:12px;padding:16px 9px;text-align:center;color:#17376c;cursor:pointer;font:inherit}.tile span{display:block;font-size:30px}.info,.panel{background:white;border-left:5px solid #d5a642;padding:17px;margin:18px 0;border-radius:10px;scroll-margin-top:65px}.contact{background:#102f62;color:white;text-align:center;padding:22px 10px;border-radius:14px}.btn{display:inline-block;background:#f3c66c;color:#17376c;padding:12px 16px;border-radius:8px;margin:5px;text-decoration:none;font-weight:bold}.wa{background:#158a46;color:white}footer{text-align:center;background:#071b43;color:white;padding:18px}small{color:#54647a}#empty{display:none}button:focus-visible,a:focus-visible{outline:3px solid #dc8c00}
-</style></head><body>
-<header id="home"><div class="logo">CSC</div><h1>MANOJ CSC ONLINE</h1><p>अटल ई सेवा केंद्र पाली</p><p>आपकी सेवा, हमारा विश्वास</p></header>
-<nav><a href="#home">होम</a><a href="#services">सेवाएं</a><a href="#updates">योजनाएं व भर्ती</a><a href="#contact">संपर्क</a></nav>
-<main><section class="hero"><h2>सभी प्रकार के ऑनलाइन कार्य</h2><p>दस्तावेज • किसान सेवाएं • बैंकिंग • सरकारी जानकारी</p><input id="search" placeholder="सेवा खोजें – जैसे आधार, PAN, किसान" aria-label="सेवा खोजें"></section>
-<h2 id="services">हमारी प्रमुख सेवाएं</h2><div class="grid" id="grid"></div><p id="empty">सेवा नहीं मिली। दूसरा नाम लिखें।</p>
-<section class="info" id="detail"><h2 id="dt">सेवा की जानकारी</h2><p id="dd">किसी सेवा पर क्लिक करके विवरण देखें।</p></section>
-<h2 id="updates">सरकारी योजनाएं एवं भर्ती जानकारी</h2>
-<section class="panel"><h3>सरकारी भर्ती</h3><p>नई भर्ती, पात्रता, अंतिम तारीख एवं आवश्यक दस्तावेजों की जानकारी के लिए केंद्र से संपर्क करें। आवेदन से पहले संबंधित विभाग की आधिकारिक सूचना जांचें।</p></section>
-<section class="panel"><h3>किसान एवं सरकारी योजनाएं</h3><p>पीएम किसान, किसान पंजीयन, सामाजिक सुरक्षा योजनाएं और अन्य उपलब्ध सेवाओं की जानकारी।</p></section>
-<section class="panel"><h3>विद्यार्थी एवं छात्रवृत्ति</h3><p>छात्रवृत्ति, प्रवेश और ऑनलाइन फॉर्म भरने में सहायता। पात्रता संबंधित आधिकारिक सूचना से जांचें।</p></section>
-<section class="panel"><h3>जरूरी दस्तावेज</h3><p>आधार कार्ड, मोबाइल नंबर, फोटो और संबंधित प्रमाण पत्र सेवा के अनुसार आवश्यक हो सकते हैं। सटीक सूची केंद्र से पूछें।</p><small>यह सूचना वेबसाइट है, सरकारी वेबसाइट नहीं।</small></section>
-<section class="panel"><h3>फोटो एवं प्रिंट सुविधा</h3><p>पासपोर्ट फोटो, फोटो कॉपी, कलर एवं ब्लैक एंड व्हाइट प्रिंट, स्कैन और कार्ड प्रिंट।</p></section>
-<section class="contact" id="contact"><h2>संपर्क करें</h2><p>अटल ई सेवा केंद्र पाली</p><p>ढीमरखेड़ा मेन रोड, पंचायत भवन के पास, पाली</p><p>मोबाइल: 8959232445</p><a class="btn" href="tel:8959232445">📞 कॉल करें</a><a class="btn wa" href="https://wa.me/918959232445">WhatsApp संपर्क</a><a class="btn wa" href="https://whatsapp.com/channel/0029Vb9eFolICVft8e4hTn47" target="_blank" rel="noopener noreferrer">📢 WhatsApp चैनल Follow करें</a></section></main>
-<footer>© Manoj CSC Online | अटल ई सेवा केंद्र पाली<br>आपकी सेवा, हमारा विश्वास</footer>
-<script>
-const data=[["🪪","आधार कार्ड","आधार संबंधी उपलब्ध सेवाओं और आवश्यक दस्तावेजों के लिए संपर्क करें।","aadhaar aadhar"],["💳","पैन कार्ड","नया पैन एवं सुधार आवेदन में सहायता।","pan"],["🏥","आयुष्मान कार्ड","आयुष्मान कार्ड एवं उपलब्ध e-KYC की जानकारी।","ayushman"],["👨‍🌾","पीएम किसान","पीएम किसान एवं किसान पंजीयन संबंधी जानकारी।","pm kisan farmer"],["👨‍👩‍👧","समग्र आईडी","समग्र आईडी एवं उपलब्ध अपडेट की जानकारी।","samagra"],["🏦","बैंकिंग एवं AEPS","उपलब्ध बैंकिंग एवं AEPS सेवाओं की जानकारी।","bank"],["📄","आय जाति निवास","प्रमाण पत्र ऑनलाइन आवेदन में सहायता।","certificate"],["🎓","छात्रवृत्ति","छात्रवृत्ति एवं शिक्षा फॉर्म की जानकारी।","scholarship"],["💼","सरकारी भर्ती","भर्ती एवं ऑनलाइन फॉर्म संबंधी जानकारी।","job vacancy"],["📋","ई श्रम कार्ड","ई श्रम संबंधी जानकारी।","eshram"],["🗳️","वोटर आईडी","वोटर आईडी संबंधी ऑनलाइन सेवाएं।","voter"],["🖨️","फोटो एवं प्रिंट","फोटो, प्रिंट, स्कैन और फोटो कॉपी।","print photo"]];
-const grid=document.getElementById("grid");data.forEach(s=>{const b=document.createElement("button");b.className="tile";b.dataset.search=(s[1]+" "+s[3]).toLowerCase();const icon=document.createElement("span");icon.textContent=s[0];const name=document.createElement("strong");name.textContent=s[1];b.append(icon,name);b.onclick=()=>{document.getElementById("dt").textContent=s[1];document.getElementById("dd").textContent=s[2];document.getElementById("detail").scrollIntoView({behavior:"smooth"});};grid.append(b);});document.getElementById("search").addEventListener("input",function(){let n=0;document.querySelectorAll(".tile").forEach(b=>{const show=b.dataset.search.includes(this.value.trim().toLowerCase());b.hidden=!show;if(show)n++;});document.getElementById("empty").style.display=n?"none":"block";});
-</script><!-- SOCIAL MEDIA CHANNELS START -->
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<section class="social-channels">
+<title>MANOJ CSC ONLINE | Atal eSeva Kendra Pali</title>
 
-<h2>हमसे सोशल मीडिया पर जुड़ें</h2>
-
-<p>
-सरकारी योजनाएं, नई भर्ती और ऑनलाइन
-सेवाओं की जानकारी सबसे पहले पाएं।
-</p>
-
-<a class="social-btn facebook"
-href="https://www.facebook.com/share/1LU41ysHxn/"
-target="_blank" rel="noopener noreferrer">
-Facebook चैनल फॉलो करें
-</a>
-
-<a class="social-btn youtube"
-href="https://youtube.com/@manojcsconline?si=9etE_1Y7glpxdOTJ"
-target="_blank" rel="noopener noreferrer">
-YouTube चैनल Subscribe करें
-</a>
-
-<a class="social-btn whatsapp"
-href="https://whatsapp.com/channel/0029Vb9eFolICVft8e4hTn47"
-target="_blank" rel="noopener noreferrer">
-WhatsApp चैनल फॉलो करें
-</a>
-
-</section>
+<meta name="description" content="MANOJ CSC ONLINE Pali - आधार कार्ड, PAN कार्ड, आयुष्मान कार्ड, ABHA, ई-श्रम, वोटर ID, सरकारी योजनाएं, ऑनलाइन आवेदन एवं डिजिटल सेवाएं।">
+<meta name="keywords" content="Manoj CSC Online, CSC Pali, Atal eSeva Kendra, Katni, PAN Card, Aadhaar, Ayushman Card, Online Services">
+<meta name="author" content="Manoj Kumar Yadav">
+<meta name="theme-color" content="#071b3b">
 
 <style>
+:root{
+ --navy:#071b3b;
+ --blue:#123f79;
+ --gold:#f5c65c;
+ --white:#ffffff;
+ --light:#f3f6fc;
+ --text:#24344d;
+ --green:#168b53;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:"Noto Sans Devanagari","Arial",sans-serif;
+ background:var(--light);
+ color:var(--text);
+ line-height:1.7;
+}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit}
 
-.social-channels{
-background:linear-gradient(145deg,#102747,#061426);
-padding:25px 15px;
-margin:20px 10px;
-border:2px solid #eab308;
-border-radius:18px;
-text-align:center;
-box-shadow:0 5px 15px #0004;
+.topbar{
+ background:#041329;
+ color:white;
+ text-align:center;
+ padding:8px;
+ font-size:13px;
+}
+header{
+ background:linear-gradient(120deg,#06152e,#123f79);
+ color:white;
+ padding:24px 15px;
+ text-align:center;
+ border-bottom:4px solid var(--gold);
+}
+.logo{
+ width:75px;height:75px;
+ border:3px solid var(--gold);
+ border-radius:50%;
+ margin:0 auto 10px;
+ display:grid;place-items:center;
+ font-size:34px;
+ background:#ffffff12;
+}
+header h1{
+ color:var(--gold);
+ font-size:clamp(25px,5vw,39px);
+ font-weight:900;
+}
+header h2{font-size:19px;margin-top:4px}
+header p{font-size:14px;color:#e0eafa}
+nav{
+ background:#09274d;
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:8px;
+ padding:12px;
+ position:sticky;
+ top:0;
+ z-index:100;
+}
+nav a{
+ color:white;
+ padding:7px 13px;
+ font-size:14px;
+ border-radius:20px;
+}
+nav a:hover{background:var(--gold);color:#071b3b}
+
+.hero{
+ background:linear-gradient(120deg,#09234b,#1761a1);
+ color:white;
+ text-align:center;
+ padding:55px 18px;
+}
+.hero h2{
+ font-size:clamp(25px,5vw,38px);
+ color:var(--gold);
+ margin-bottom:12px;
+}
+.hero p{max-width:700px;margin:auto}
+.hero-buttons{
+ display:flex;justify-content:center;
+ flex-wrap:wrap;gap:12px;margin-top:25px;
+}
+.btn{
+ display:inline-block;
+ padding:11px 22px;
+ border-radius:30px;
+ font-weight:bold;
+ transition:.2s;
+}
+.btn-gold{background:var(--gold);color:#071b3b}
+.btn-white{background:white;color:#09234b}
+.btn-green{background:var(--green);color:white}
+.btn:hover{transform:translateY(-3px)}
+
+.container{
+ max-width:1150px;
+ margin:auto;
+ padding:35px 16px;
+}
+.section-title{
+ text-align:center;
+ margin-bottom:25px;
+}
+.section-title h2{
+ color:var(--navy);
+ font-size:27px;
+}
+.section-title p{color:#64748b}
+
+.searchbox{
+ max-width:650px;
+ margin:0 auto 20px;
+}
+.searchbox input{
+ width:100%;
+ padding:14px 18px;
+ border:2px solid #dce4f1;
+ border-radius:30px;
+ outline:none;
+ background:white;
+ font-size:15px;
+}
+.searchbox input:focus{border-color:#1761a1}
+
+.filters{
+ display:flex;justify-content:center;
+ gap:8px;flex-wrap:wrap;
+ margin-bottom:25px;
+}
+.filter{
+ border:1px solid #cbd5e1;
+ padding:7px 15px;
+ border-radius:25px;
+ background:white;
+ cursor:pointer;
+ color:var(--navy);
+}
+.filter.active,.filter:hover{
+ background:var(--navy);
+ color:white;
+}
+.services{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:17px;
+}
+.service{
+ background:white;
+ border:1px solid #e2e8f0;
+ border-radius:15px;
+ padding:20px 15px;
+ text-align:center;
+ box-shadow:0 5px 18px #102a5010;
+ transition:.25s;
+}
+.service:hover{
+ transform:translateY(-5px);
+ box-shadow:0 10px 25px #102a5020;
+ border-color:var(--gold);
+}
+.service .emoji{font-size:36px}
+.service h3{color:var(--navy);font-size:17px;margin:7px 0}
+.service p{font-size:13px;color:#64748b}
+.service a{
+ display:inline-block;
+ margin-top:12px;
+ color:#1260a5;
+ font-weight:bold;
+ font-size:14px;
+}
+.empty{
+ display:none;
+ text-align:center;
+ padding:25px;
+ color:#64748b;
 }
 
-.social-channels h2{
-color:#ffd700;
-font-size:24px;
-margin-bottom:10px;
+.feature{
+ background:white;
+ border-radius:16px;
+ padding:25px;
+ margin-top:20px;
+ box-shadow:0 5px 20px #102a5010;
+}
+.feature h2{color:var(--navy);margin-bottom:15px}
+.feature-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ gap:15px;
+}
+.feature-item{
+ background:#f2f6fc;
+ border-left:4px solid var(--gold);
+ padding:15px;
+ border-radius:8px;
+}
+.feature-item b{color:var(--navy)}
+
+.social-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ gap:15px;
+}
+.social{
+ padding:19px;
+ border-radius:13px;
+ background:white;
+ text-align:center;
+ box-shadow:0 5px 18px #102a5010;
+}
+.social h3{color:var(--navy);margin-bottom:8px}
+.social a{
+ display:inline-block;
+ background:var(--navy);
+ color:white;
+ border-radius:25px;
+ padding:7px 20px;
+ font-size:14px;
 }
 
-.social-channels p{
-color:white;
-font-size:16px;
+.contact{
+ background:linear-gradient(120deg,#071b3b,#124c83);
+ color:white;
+ text-align:center;
+ border-radius:18px;
+ padding:35px 18px;
+}
+.contact h2{color:var(--gold);font-size:27px}
+.contact p{margin:8px 0}
+.contact-buttons{
+ display:flex;justify-content:center;
+ flex-wrap:wrap;gap:12px;margin-top:20px;
 }
 
-.social-btn{
-display:block;
-padding:15px;
-margin:12px auto;
-max-width:400px;
-border-radius:12px;
-color:white !important;
-font-size:18px;
-font-weight:bold;
-text-decoration:none;
-box-shadow:0 4px 8px #0005;
-transition:0.3s;
+footer{
+ background:#041329;
+ color:white;
+ text-align:center;
+ padding:25px 12px;
+ font-size:13px;
 }
+footer strong{color:var(--gold)}
+footer a{color:#f5c65c}
 
-.social-btn:hover{
-transform:scale(1.03);
-opacity:0.9;
+.whatsapp-float{
+ position:fixed;
+ bottom:20px;right:18px;
+ background:#16a34a;
+ color:white;
+ width:55px;height:55px;
+ display:grid;place-items:center;
+ border-radius:50%;
+ font-size:27px;
+ box-shadow:0 4px 15px #0004;
+ z-index:200;
 }
-
-.facebook{
-background:#1877F2;
-}
-
-.youtube{
-background:#FF0000;
-}
-
-.whatsapp{
-background:#16A34A;
-}
-
-</style>
-
-<!-- SOCIAL MEDIA CHANNELS END --><!-- MANOJ CSC BANNER START -->
-
-<style>
-.new-banner-section{
-max-width:1100px;
-margin:30px auto;
-padding:15px;
-font-family:Arial,sans-serif;
-}
-
-.new-banner-heading{
-text-align:center;
-background:linear-gradient(90deg,#002b80,#087cff);
-color:white;
-padding:15px;
-border:3px solid gold;
-border-radius:12px;
-font-size:24px;
-font-weight:bold;
-margin-bottom:20px;
-}
-
-.new-banner-container{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:20px;
-}
-
-.new-banner-card{
-background:white;
-border:3px solid #e8b923;
-border-radius:15px;
-overflow:hidden;
-text-align:center;
-box-shadow:0 4px 15px #0003;
-}
-
-.new-banner-card img{
-width:100%;
-height:auto;
-display:block;
-}
-
-.new-banner-title{
-background:#003b8e;
-color:white;
-padding:12px;
-font-size:18px;
-font-weight:bold;
-}
-
-.new-banner-button{
-display:inline-block;
-background:linear-gradient(90deg,#ff9800,#e53935);
-color:white;
-padding:12px 20px;
-margin:15px;
-border-radius:25px;
-text-decoration:none;
-font-weight:bold;
-}
-
 @media(max-width:600px){
-.new-banner-container{
-grid-template-columns:1fr;
-}
-.new-banner-heading{
-font-size:19px;
-}
-}
-</style>
-
-<section class="new-banner-section"
-id="latest-banners">
-
-<div class="new-banner-heading">
-📢 नवीनतम सरकारी योजनाएं एवं अपडेट
-</div>
-
-<div class="new-banner-container">
-
-<!-- BANNER 1 -->
-
-<div class="new-banner-card">
-
-<a href="./file_0000000001ac9211b8b0e0e528fd415b.png"
-target="_blank">
-
-<img src="./file_0000000001ac9211b8b0e0e528fd415b.png"
-alt="उत्कृष्ट एवं मॉडल स्कूल प्रवेश परीक्षा 2027-28">
-
-</a>
-
-<div class="new-banner-title">
-🎓 उत्कृष्ट एवं मॉडल स्कूल प्रवेश 2027-28
-</div>
-
-<a class="new-banner-button"
-href="https://www.mponline.gov.in/"
-target="_blank">
-
-आवेदन पोर्टल देखें
-
-</a>
-
-</div>
-
-<!-- BANNER 2 -->
-
-<div class="new-banner-card">
-
-<a href="./file_000000006b2492118dcfb04f2572b471.png"
-target="_blank">
-
-<img src="./file_000000006b2492118dcfb04f2572b471.png"
-alt="मुख्यमंत्री लाड़ली बहना योजना किस्त अपडेट">
-
-</a>
-
-<div class="new-banner-title">
-🌹 मुख्यमंत्री लाड़ली बहना योजना
-</div>
-
-<a class="new-banner-button"
-href="https://cmladlibahna.mp.gov.in/"
-target="_blank">
-
-किस्त स्टेटस देखें
-
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- MANOJ CSC BANNER END --><!-- PAN AYUSHMAN POSTER START -->
-
-<style>
-.manoj-poster-section{
-max-width:1100px;
-margin:30px auto;
-padding:15px;
-font-family:Arial,sans-serif;
-}
-
-.manoj-poster-heading{
-text-align:center;
-background:linear-gradient(90deg,#002b80,#087cff);
-color:white;
-padding:15px;
-border:3px solid gold;
-border-radius:12px;
-font-size:23px;
-font-weight:bold;
-margin-bottom:20px;
-}
-
-.manoj-poster-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:20px;
-}
-
-.manoj-poster-card{
-background:white;
-border:2px solid #e4b308;
-border-radius:15px;
-overflow:hidden;
-text-align:center;
-box-shadow:0 4px 12px #0002;
-}
-
-.manoj-poster-card img{
-width:100%;
-height:auto;
-display:block;
-}
-
-.manoj-poster-title{
-font-size:21px;
-font-weight:bold;
-color:#002b80;
-padding:12px;
-}
-
-.manoj-poster-desc{
-font-size:16px;
-color:#333;
-padding:10px;
-line-height:1.6;
-}
-
-.manoj-poster-btn{
-display:block;
-background:linear-gradient(90deg,#0055aa,#008cff);
-color:white !important;
-text-decoration:none;
-padding:12px;
-margin:12px;
-border-radius:10px;
-font-weight:bold;
-}
-
-@media(max-width:650px){
-.manoj-poster-grid{
-grid-template-columns:1fr;
-}
+ .container{padding:27px 13px}
+ nav{gap:3px}
+ nav a{font-size:12px;padding:7px 9px}
+ .services{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .service{padding:15px 8px}
+ .service h3{font-size:14px}
+ .service p{font-size:12px}
+ .service .emoji{font-size:29px}
 }
 </style>
+</head>
 
-<section class="manoj-poster-section">
+<body>
 
-<div class="manoj-poster-heading">
-📢 PAN कार्ड एवं आयुष्मान कार्ड सेवाएं
+<div class="topbar">
+ 🙏 स्वागत है | MANOJ CSC ONLINE – आपकी सेवा, हमारा विश्वास
 </div>
 
-<div class="manoj-poster-grid">
+<header>
+ <div class="logo">🏛️</div>
+ <h1>MANOJ CSC ONLINE</h1>
+ <h2>अटल ई सेवा केंद्र पाली</h2>
+ <p>डिजिटल सेवाएँ • सरकारी योजनाएँ • शिक्षा • रोजगार</p>
+ <p>📍 ढीमरखेड़ा मेन रोड, पंचायत भवन के पास, पाली</p>
+</header>
 
-<!-- PAN CARD POSTER -->
+<nav>
+ <a href="#home">🏠 होम</a>
+ <a href="#services">सेवाएँ</a>
+ <a href="#about">हमारे बारे में</a>
+ <a href="#social">सोशल मीडिया</a>
+ <a href="#contact">संपर्क करें</a>
+</nav>
 
-<div class="manoj-poster-card">
-
-<a href="./pan-card.jpg" target="_blank">
-<img src="./pan-card.jpg"
-alt="PAN Card Manoj CSC Online Pali"
-loading="lazy">
-</a>
-
-<div class="manoj-poster-title">
-💳 PAN कार्ड सेवाएं
-</div>
-
-<div class="manoj-poster-desc">
-नया पैन कार्ड बनवाएं।<br>
-पैन कार्ड में नाम, जन्मतिथि एवं अन्य जानकारी सुधार करवाएं।<br>
-PAN कार्ड संबंधी जानकारी के लिए संपर्क करें।
-</div>
-
-<a class="manoj-poster-btn"
-href="https://www.onlineservices.nsdl.com/"
-target="_blank"
-rel="noopener noreferrer">
-PAN कार्ड पोर्टल देखें
-</a>
-
-</div>
-
-<!-- AYUSHMAN CARD POSTER -->
-
-<div class="manoj-poster-card">
-
-<a href="./ayushman-card.jpg" target="_blank">
-<img src="./ayushman-card.jpg"
-alt="Ayushman Card Manoj CSC Online Pali"
-loading="lazy">
-</a>
-
-<div class="manoj-poster-title">
-🏥 आयुष्मान कार्ड सेवाएं
-</div>
-
-<div class="manoj-poster-desc">
-नया आयुष्मान कार्ड बनवाएं।<br>
-पात्रता जांच एवं कार्ड डाउनलोड की जानकारी प्राप्त करें।<br>
-आयुष्मान कार्ड संबंधी सहायता उपलब्ध।
-</div>
-
-<a class="manoj-poster-btn"
-href="https://beneficiary.nha.gov.in/"
-target="_blank"
-rel="noopener noreferrer">
-आयुष्मान पोर्टल देखें
-</a>
-
-</div>
-
-</div>
-
-<div style="text-align:center;
-background:#002b80;
-color:white;
-padding:15px;
-margin-top:20px;
-border-radius:12px;
-line-height:1.8;">
-
-<b>MANOJ CSC ONLINE</b><br>
-अटल ई सेवा केंद्र पाली<br>
-📍 ढीमरखेड़ा मेन रोड, पंचायत भवन के पास, पाली<br>
-📞 8959232445<br>
-
-<a href="https://whatsapp.com/channel/0029Vb9eFolICVft8e4hTn47"
-target="_blank"
-rel="noopener noreferrer"
-style="color:#ffdf00;font-weight:bold;">
-हमारा WhatsApp चैनल फॉलो करें
-</a>
-
-</div>
-
+<section class="hero" id="home">
+ <h2>आपका अपना डिजिटल सेवा केंद्र</h2>
+ <p>
+ सभी प्रकार के ऑनलाइन कार्यों, सरकारी योजनाओं,
+ प्रमाण पत्र, कार्ड, शिक्षा एवं रोजगार संबंधी जानकारी
+ और आवेदन सहायता के लिए हमारे केंद्र से जुड़ें।
+ </p>
+ <div class="hero-buttons">
+  <a class="btn btn-gold" href="#services">हमारी सेवाएँ देखें</a>
+  <a class="btn btn-white" href="tel:8959232445">📞 अभी कॉल करें</a>
+  <a class="btn btn-green" href="https://wa.me/918959232445">WhatsApp करें</a>
+ </div>
 </section>
 
-<!-- PAN AYUSHMAN POSTER END --><!-- MANOJ CSC FOUR POSTER START -->
-
-<style>
-
-.csc-four-section{
-max-width:1100px;
-margin:30px auto;
-padding:15px;
-font-family:Arial,sans-serif;
-}
-
-.csc-four-heading{
-text-align:center;
-background:linear-gradient(90deg,#002b80,#087cff);
-color:white;
-padding:15px;
-border:3px solid gold;
-border-radius:12px;
-font-size:24px;
-font-weight:bold;
-margin-bottom:20px;
-}
-
-.csc-four-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:20px;
-}
-
-.csc-four-card{
-background:white;
-border:2px solid #e4b308;
-border-radius:15px;
-overflow:hidden;
-text-align:center;
-box-shadow:0 4px 12px #0003;
-}
-
-.csc-four-card img{
-width:100%;
-height:auto;
-display:block;
-}
-
-.csc-four-title{
-font-size:21px;
-font-weight:bold;
-color:#002b80;
-padding:12px;
-}
-
-.csc-four-button{
-display:block;
-background:linear-gradient(90deg,#0055aa,#008cff);
-color:white !important;
-text-decoration:none;
-padding:12px;
-margin:12px;
-border-radius:10px;
-font-weight:bold;
-}
-
-.csc-four-button:hover{
-background:#008000;
-}
-
-@media(max-width:650px){
-
-.csc-four-grid{
-grid-template-columns:1fr;
-}
-
-.csc-four-heading{
-font-size:20px;
-}
-
-}
-
-</style>
-
-
-<section class="csc-four-section">
-
-<div class="csc-four-heading">
-
-📢 नवीनतम सरकारी भर्तियां एवं ऑनलाइन सेवाएं
-
-</div>
-
-
-<div class="csc-four-grid">
-
-
-<!-- POSTER 1 : ANGANWADI -->
-
-<div class="csc-four-card">
-
-<a href="./anganwadi.jpg"
-target="_blank">
-
-<img src="./anganwadi.jpg"
-alt="MP Anganwadi Bharti 2027 Manoj CSC Online"
-loading="lazy">
-
-</a>
-
-<div class="csc-four-title">
-
-👩 आंगनबाड़ी कार्यकर्ता एवं सहायिका भर्ती 2027
-
-</div>
-
-<a class="csc-four-button"
-href="https://www.mponline.gov.in/"
-target="_blank"
-rel="noopener noreferrer">
-
-आवेदन पोर्टल देखें
-
-</a>
-
-</div>
-
-
-<!-- POSTER 2 : E SHR​​AM -->
-
-<div class="csc-four-card">
-
-<a href="./eshram.jpg"
-target="_blank">
-
-<img src="./eshram.jpg"
-alt="e-Shram Card Manoj CSC Online Pali"
-loading="lazy">
-
-</a>
-
-<div class="csc-four-title">
-
-👷 e-Shram श्रमिक कार्ड सेवाएं
-
-</div>
-
-<a class="csc-four-button"
-href="https://eshram.gov.in/"
-target="_blank"
-rel="noopener noreferrer">
-
-e-Shram पोर्टल देखें
-
-</a>
-
-</div>
-
-
-<!-- POSTER 3 : PAN CARD -->
-
-<div class="csc-four-card">
-
-<a href="./pan-card.jpg"
-target="_blank">
-
-<img src="./pan-card.jpg"
-alt="PAN Card Services Manoj CSC Online"
-loading="lazy">
-
-</a>
-
-<div class="csc-four-title">
-
-💳 PAN कार्ड सेवाएं
-
-</div>
-
-<a class="csc-four-button"
-href="https://www.onlineservices.nsdl.com/"
-target="_blank"
-rel="noopener noreferrer">
-
-PAN कार्ड पोर्टल देखें
-
-</a>
-
-</div>
-
-
-<!-- POSTER 4 : AYUSHMAN CARD -->
-
-<div class="csc-four-card">
-
-<a href="./ayushman-card.jpg"
-target="_blank">
-
-<img src="./ayushman-card.jpg"
-alt="Ayushman Card Manoj CSC Online Pali"
-loading="lazy">
-
-</a>
-
-<div class="csc-four-title">
-
-🏥 आयुष्मान कार्ड सेवाएं
-
-</div>
-
-<a class="csc-four-button"
-href="https://beneficiary.nha.gov.in/"
-target="_blank"
-rel="noopener noreferrer">
-
-आयुष्मान कार्ड पोर्टल देखें
-
-</a>
-
-</div>
-
-
-</div>
-
+<main>
+
+<section class="container" id="services">
+ <div class="section-title">
+  <h2>🌐 हमारी प्रमुख ऑनलाइन सेवाएँ</h2>
+  <p>अपनी जरूरत की सेवा यहाँ खोजें</p>
+ </div>
+
+ <div class="searchbox">
+  <input type="search" id="search"
+   placeholder="🔍 सेवा खोजें... जैसे PAN, आधार, आयुष्मान">
+ </div>
+
+ <div class="filters">
+  <button class="filter active" data-category="all">सभी सेवाएँ</button>
+  <button class="filter" data-category="card">कार्ड सेवाएँ</button>
+  <button class="filter" data-category="certificate">प्रमाण पत्र</button>
+  <button class="filter" data-category="government">सरकारी योजनाएँ</button>
+  <button class="filter" data-category="other">अन्य सेवाएँ</button>
+ </div>
+
+ <div class="services" id="serviceList">
+
+  <article class="service" data-category="card">
+   <div class="emoji">🪪</div>
+   <h3>आधार कार्ड सेवा</h3>
+   <p>आधार प्रिंट एवं उपलब्ध अपडेट संबंधी सहायता।</p>
+   <a href="https://wa.me/918959232445?text=मुझे%20आधार%20सेवा%20की%20जानकारी%20चाहिए">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="card">
+   <div class="emoji">💳</div>
+   <h3>PAN कार्ड</h3>
+   <p>नया PAN आवेदन, सुधार एवं डाउनलोड सहायता।</p>
+   <a href="https://wa.me/918959232445?text=मुझे%20PAN%20कार्ड%20की%20जानकारी%20चाहिए">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="card">
+   <div class="emoji">🏥</div>
+   <h3>आयुष्मान कार्ड</h3>
+   <p>पात्रता जाँच, कार्ड एवं e-KYC सहायता।</p>
+   <a href="https://wa.me/918959232445?text=मुझे%20आयुष्मान%20कार्ड%20की%20जानकारी%20चाहिए">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="card">
+   <div class="emoji">🩺</div>
+   <h3>ABHA हेल्थ कार्ड</h3>
+   <p>ABHA ID बनाने एवं संबंधित सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="card">
+   <div class="emoji">👷</div>
+   <h3>ई-श्रम कार्ड</h3>
+   <p>ई-श्रम पंजीयन एवं उपलब्ध अपडेट सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="card">
+   <div class="emoji">📋</div>
+   <h3>ई-संबल सेवाएँ</h3>
+   <p>संबंधित पंजीयन एवं ऑनलाइन आवेदन सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="card">
+   <div class="emoji">🗳️</div>
+   <h3>वोटर ID कार्ड</h3>
+   <p>नया मतदाता पंजीयन एवं संशोधन सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="card">
+   <div class="emoji">🚘</div>
+   <h3>ड्राइविंग लाइसेंस</h3>
+   <p>लाइसेंस आवेदन एवं संबंधित ऑनलाइन सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="other">
+   <div class="emoji">✈️</div>
+   <h3>पासपोर्ट सेवा</h3>
+   <p>पासपोर्ट आवेदन प्रक्रिया में सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="certificate">
+   <div class="emoji">📄</div>
+   <h3>आय प्रमाण पत्र</h3>
+   <p>ऑनलाइन आय प्रमाण पत्र आवेदन सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="certificate">
+   <div class="emoji">📜</div>
+   <h3>जाति प्रमाण पत्र</h3>
+   <p>जाति प्रमाण पत्र आवेदन सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="certificate">
+   <div class="emoji">🏠</div>
+   <h3>निवास प्रमाण पत्र</h3>
+   <p>स्थानीय निवास प्रमाण पत्र आवेदन सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="government">
+   <div class="emoji">🌾</div>
+   <h3>किसान ID एवं कृषि सेवाएँ</h3>
+   <p>किसान पंजीयन एवं कृषि योजनाओं की जानकारी।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="government">
+   <div class="emoji">👨‍👩‍👧</div>
+   <h3>समग्र ID</h3>
+   <p>समग्र संशोधन एवं e-KYC सहायता।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="government">
+   <div class="emoji">🎓</div>
+   <h3>छात्रवृत्ति एवं शिक्षा</h3>
+   <p>छात्रवृत्ति, प्रवेश एवं शिक्षा संबंधी आवेदन।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="government">
+   <div class="emoji">💼</div>
+   <h3>रोजगार एवं सरकारी भर्ती</h3>
+   <p>सरकारी नौकरी, भर्ती एवं ऑनलाइन फॉर्म जानकारी।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="other">
+   <div class="emoji">🏦</div>
+   <h3>बैंकिंग एवं AEPS</h3>
+   <p>उपलब्ध बैंकिंग एवं डिजिटल भुगतान सेवाएँ।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+  <article class="service" data-category="other">
+   <div class="emoji">🖨️</div>
+   <h3>प्रिंट एवं फोटोकॉपी</h3>
+   <p>फोटो, प्रिंट, स्कैन एवं फोटोकॉपी सुविधा।</p>
+   <a href="https://wa.me/918959232445">जानकारी लें →</a>
+  </article>
+
+ </div>
+
+ <div class="empty" id="empty">
+  आपकी खोज से संबंधित कोई सेवा नहीं मिली।
+ </div>
 </section>
 
-<!-- MANOJ CSC FOUR POSTER END --><!-- MANOJ CSC FOUR POSTER START -->
-
-<style>
-
-.csc-four-section{
-max-width:1100px;
-margin:30px auto;
-padding:15px;
-font-family:Arial,sans-serif;
-}
-
-.csc-four-heading{
-text-align:center;
-background:linear-gradient(90deg,#002b80,#087cff);
-color:white;
-padding:15px;
-border:3px solid gold;
-border-radius:12px;
-font-size:24px;
-font-weight:bold;
-margin-bottom:20px;
-}
-
-.csc-four-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:20px;
-}
-
-.csc-four-card{
-background:white;
-border:2px solid #e4b308;
-border-radius:15px;
-overflow:hidden;
-text-align:center;
-box-shadow:0 4px 12px #0003;
-}
-
-.csc-four-card img{
-width:100%;
-height:auto;
-display:block;
-}
-
-.csc-four-title{
-font-size:21px;
-font-weight:bold;
-color:#002b80;
-padding:12px;
-}
-
-.csc-four-button{
-display:block;
-background:linear-gradient(90deg,#0055aa,#008cff);
-color:white !important;
-text-decoration:none;
-padding:12px;
-margin:12px;
-border-radius:10px;
-font-weight:bold;
-}
-
-.csc-four-button:hover{
-background:#008000;
-}
-
-@media(max-width:650px){
-
-.csc-four-grid{
-grid-template-columns:1fr;
-}
-
-.csc-four-heading{
-font-size:20px;
-}
-
-}
-
-</style>
-
-
-<section class="csc-four-section">
-
-<div class="csc-four-heading">
-
-📢 नवीनतम सरकारी भर्तियां एवं ऑनलाइन सेवाएं
-
-</div>
-
-
-<div class="csc-four-grid">
-
-
-<!-- POSTER 1 : ANGANWADI -->
-
-<div class="csc-four-card">
-
-<a href="./anganwadi.jpg"
-target="_blank">
-
-<img src="./anganwadi.jpg"
-alt="MP Anganwadi Bharti 2027 Manoj CSC Online"
-loading="lazy">
-
-</a>
-
-<div class="csc-four-title">
-
-👩 आंगनबाड़ी कार्यकर्ता एवं सहायिका भर्ती 2027
-
-</div>
-
-<a class="csc-four-button"
-href="https://www.mponline.gov.in/"
-target="_blank"
-rel="noopener noreferrer">
-
-आवेदन पोर्टल देखें
-
-</a>
-
-</div>
-
-
-<!-- POSTER 2 : E SHR​​AM -->
-
-<div class="csc-four-card">
-
-<a href="./eshram.jpg"
-target="_blank">
-
-<img src="./eshram.jpg"
-alt="e-Shram Card Manoj CSC Online Pali"
-loading="lazy">
-
-</a>
-
-<div class="csc-four-title">
-
-👷 e-Shram श्रमिक कार्ड सेवाएं
-
-</div>
-
-<a class="csc-four-button"
-href="https://eshram.gov.in/"
-target="_blank"
-rel="noopener noreferrer">
-
-e-Shram पोर्टल देखें
-
-</a>
-
-</div>
-
-
-<!-- POSTER 3 : PAN CARD -->
-
-<div class="csc-four-card">
-
-<a href="./pan-card.jpg"
-target="_blank">
-
-<img src="./pan-card.jpg"
-alt="PAN Card Services Manoj CSC Online"
-loading="lazy">
-
-</a>
-
-<div class="csc-four-title">
-
-💳 PAN कार्ड सेवाएं
-
-</div>
-
-<a class="csc-four-button"
-href="https://www.onlineservices.nsdl.com/"
-target="_blank"
-rel="noopener noreferrer">
-
-PAN कार्ड पोर्टल देखें
-
-</a>
-
-</div>
-
-
-<!-- POSTER 4 : AYUSHMAN CARD -->
-
-<div class="csc-four-card">
-
-<a href="./ayushman-card.jpg"
-target="_blank">
-
-<img src="./ayushman-card.jpg"
-alt="Ayushman Card Manoj CSC Online Pali"
-loading="lazy">
-
-</a>
-
-<div class="csc-four-title">
-
-🏥 आयुष्मान कार्ड सेवाएं
-
-</div>
-
-<a class="csc-four-button"
-href="https://beneficiary.nha.gov.in/"
-target="_blank"
-rel="noopener noreferrer">
-
-आयुष्मान कार्ड पोर्टल देखें
-
-</a>
-
-</div>
-
-
-</div>
-
+<section class="container" id="about">
+ <div class="feature">
+  <div class="section-title">
+   <h2>हमारे बारे में</h2>
+   <p>आपकी सेवा, हमारा विश्वास</p>
+  </div>
+  <p>
+   MANOJ CSC ONLINE – अटल ई सेवा केंद्र पाली में
+   नागरिकों को विभिन्न डिजिटल सेवाओं, ऑनलाइन आवेदन,
+   सरकारी योजनाओं, शिक्षा एवं रोजगार संबंधी जानकारी
+   और आवेदन प्रक्रिया में सहायता प्रदान की जाती है।
+  </p>
+  <br>
+  <div class="feature-grid">
+   <div class="feature-item">
+    <b>⚡ सरल सेवा</b>
+    <p>ऑनलाइन आवेदन में सहायता।</p>
+   </div>
+   <div class="feature-item">
+    <b>🤝 विश्वसनीय सहयोग</b>
+    <p>सेवा संबंधी जानकारी एवं मार्गदर्शन।</p>
+   </div>
+   <div class="feature-item">
+    <b>🌐 डिजिटल सुविधा</b>
+    <p>एक ही स्थान पर अनेक ऑनलाइन सेवाएँ।</p>
+   </div>
+  </div>
+ </div>
 </section>
 
-<!-- MANOJ CSC FOUR POSTER END --></body></html>
+<section class="container" id="social">
+ <div class="section-title">
+  <h2>❤️ हमारे डिजिटल परिवार से जुड़ें</h2>
+  <p>सरकारी योजनाओं, नई सेवाओं और भर्ती की जानकारी पाएं।</p>
+ </div>
+
+ <div class="social-grid">
+
+  <div class="social">
+   <h3>📲 WhatsApp Channel</h3>
+   <p>नवीनतम अपडेट के लिए Follow करें।</p><br>
+   <a href="https://whatsapp.com/channel/0029Vb9eFolICVft8e4hT" target="_blank">Follow करें</a>
+  </div>
+
+  <div class="social">
+   <h3>📘 Facebook</h3>
+   <p>हमारे Facebook पेज से जुड़ें।</p><br>
+   <a href="https://www.facebook.com/share/1LU41ysHxn/" target="_blank">Follow करें</a>
+  </div>
+
+  <div class="social">
+   <h3>🐦 Twitter (X)</h3>
+   <p>नए अपडेट के लिए Follow करें।</p><br>
+   <a href="https://x.com/ManojCSCOnline" target="_blank">Follow करें</a>
+  </div>
+
+  <div class="social">
+   <h3>▶️ YouTube</h3>
+   <p>वीडियो एवं जानकारी के लिए Subscribe करें।</p><br>
+   <a href="https://youtube.com/@manojcsconline" target="_blank">Subscribe करें</a>
+  </div>
+
+ </div>
+</section>
+
+<section class="container" id="contact">
+ <div class="contact">
+  <h2>📞 हमसे संपर्क करें</h2>
+  <h3>MANOJ CSC ONLINE</h3>
+  <p>अटल ई सेवा केंद्र पाली</p>
+  <p>📍 ढीमरखेड़ा मेन रोड, पंचायत भवन के पास, पाली</p>
+  <p>📱 मोबाइल: 8959232445</p>
+
+  <div class="contact-buttons">
+   <a class="btn btn-gold" href="tel:8959232445">📞 कॉल करें</a>
+   <a class="btn btn-green" href="https://wa.me/918959232445">WhatsApp करें</a>
+  </div>
+ </div>
+</section>
+
+<section class="container">
+ <div class="feature" style="text-align:center">
+  <h2>🌍 हमारी वेबसाइट को शेयर करें</h2>
+  <p>हमारी सेवाओं की जानकारी अपने दोस्तों एवं परिवार तक पहुँचाएँ।</p>
+  <br>
+  <button class="btn btn-gold" onclick="shareWebsite()">
+   🔗 वेबसाइट शेयर करें
+  </button>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <strong>MANOJ CSC ONLINE</strong>
+ <p>अटल ई सेवा केंद्र पाली</p>
+ <p>आपकी सेवा, हमारा विश्वास।</p>
+ <p>
+  <a href="https://manojcsconlinepali.github.io/manoj-csc-online/">
+   Official Website
+  </a>
+ </p>
+ <p>© <span id="year"></span> Manoj CSC Online. All Rights Reserved.</p>
+ <p>Designed for MANOJ CSC ONLINE</p>
+</footer>
+
+<a class="whatsapp-float"
+ href="https://wa.me/918959232445"
+ target="_blank" aria-label="WhatsApp">✆</a>
+
+<script>
+const search = document.getElementById("search");
+const cards = [...document.querySelectorAll(".service")];
+const filters = [...document.querySelectorAll(".filter")];
+const empty = document.getElementById("empty");
+
+let category = "all";
+
+function filterServices(){
+ const query = search.value.toLowerCase().trim();
+ let count = 0;
+
+ cards.forEach(card => {
+  const matchText = card.innerText.toLowerCase().includes(query);
+  const matchCategory = category === "all" ||
+                        card.dataset.category === category;
+
+  const show = matchText && matchCategory;
+  card.style.display = show ? "" : "none";
+  if(show) count++;
+ });
+
+ empty.style.display = count ? "none" : "block";
+}
+
+search.addEventListener("input",filterServices);
+
+filters.forEach(button=>{
+ button.addEventListener("click",()=>{
+  filters.forEach(b=>b.classList.remove("active"));
+  button.classList.add("active");
+  category = button.dataset.category;
+  filterServices();
+ });
+});
+
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+function shareWebsite(){
+ const data = {
+  title:"MANOJ CSC ONLINE",
+  text:"MANOJ CSC ONLINE – अटल ई सेवा केंद्र पाली की वेबसाइट देखें।",
+  url:"https://manojcsconlinepali.github.io/manoj-csc-online/"
+ };
+
+ if(navigator.share){
+  navigator.share(data).catch(()=>{});
+ }else if(navigator.clipboard){
+  navigator.clipboard.writeText(data.url)
+   .then(()=>alert("वेबसाइट लिंक कॉपी हो गया!"));
+ }else{
+  prompt("वेबसाइट लिंक कॉपी करें:",data.url);
+ }
+}
+</script>
+
+</body>
+</html>
